@@ -1,7 +1,7 @@
 # Privacy Policy
 **Ultimo aggiornamento: Ottobre 2026**
 
-La presente Privacy Policy descrive le modalità di raccolta, utilizzo e gestione dei dati per tutte le applicazioni e i giochi mobili sviluppati e pubblicati da **Davide Raimondi** sul Google Play Store (inclusi, ma non limitati a: *SpendSmart, Matita Magica, Neon Impact, Cyber Rush: Overdrive, ChromaCoil, Octo-Hop Deluxe, Bubble Echoes, Brain Duel*).
+La presente Privacy Policy descrive le modalità di raccolta, utilizzo e gestione dei dati per tutte le applicazioni e i giochi mobili sviluppati da **Davide Raimondi** per la pubblicazione su Google Play (inclusi, ma non limitati a: *SpendSmart, Matita Magica, Neon Impact, Cyber Rush: Overdrive, ChromaCoil, Octo-Hop Deluxe, Bubble Echoes, Brain Duel*).
 
 ## 1. Raccolta e Utilizzo dei Dati
 Le nostre applicazioni sono progettate per rispettare rigorosamente la privacy degli utenti. Tutte le app funzionano in locale sul dispositivo. Non raccogliamo, trasmettiamo, archiviamo o vendiamo dati personali, log di navigazione o informazioni di contatto su server esterni o database cloud.
